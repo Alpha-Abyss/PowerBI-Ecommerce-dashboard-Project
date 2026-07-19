@@ -8,7 +8,7 @@ This project is an interactive Power BI dashboard designed to analyze and monito
 
 ## Dashboard Preview
 
-![Dashboard](Images/Dashboard.png)
+![Dashboard](Images/DashBoard-img.png)
 
 ---
 
