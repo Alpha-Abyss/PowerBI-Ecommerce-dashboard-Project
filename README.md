@@ -8,7 +8,8 @@ This project is an interactive Power BI dashboard designed to analyze and monito
 
 ## Dashboard Preview
 
-![Dashboard](Images/DashBoard-img.png)
+![Dashboard](DashBoard-img.png)
+![Dashboard](Ecommerce_Dashboard_P_bi.png)
 
 ---
 
