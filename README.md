@@ -33,46 +33,45 @@ The objective of this dashboard is to help stakeholders:
 
 The dashboard provides key performance indicators including:
 
-- Total Sales Amount
-- Total Quantity Sold
-- Total Profit
-- Average Order Value
+- Total Sales Amount: 126M
+- Total Quantity Sold: 56K
+- Total Profit: 15M
+- Average Order Value: 36M
 
 ---
 
 ### 2. Which customers generate the highest sales?
 
-Analyze customer contribution and identify top customers based on sales performance.
+Ritu Sharma and Anjali Roy are the most Consistent Buyers which result in highest sales
 
 ---
 
 ### 3. Which product categories sell the most?
 
-Track product demand by category and understand purchasing trends.
+Sports and Beauty products are most selling products.
 
 ---
 
 ### 4. Which sub-categories generate the highest profit?
 
-Identify the most profitable products and compare performance across sub-categories.
+Dumbbells and cricket bats generated highest profit among sub-categories.
 
 ---
 
 ### 5. Which payment methods are used most frequently?
 
-Understand customer payment preferences through payment mode analysis.
-
+Cash on delevery and Cradit card are most frequently used payment methods.
 ---
 
 ### 6. How does profit change over time?
 
-Monitor monthly profit trends and identify periods of strong or weak performance.
+Profit changes throught out the year and there are ups and downs in diffent months but the profit ranges from 1M to 1.5M.
 
 ---
 
 ### 7. How does performance vary across regions?
 
-Use state filters and interactive visualizations to analyze regional sales performance.
+Maharashtra is the only region that has more then 2X performance compaire to other regions.
 
 ---
 
