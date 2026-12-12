@@ -60,7 +60,8 @@ Dumbbells and cricket bats generated highest profit among sub-categories.
 
 ### 5. Which payment methods are used most frequently?
 
-######Cash on delevery and Cradit card are most frequently used payment methods.
+Cash on Delivery and Cradit card are most frequently used Payment Methos.
+
 ---
 
 ### 6. How does profit change over time?
